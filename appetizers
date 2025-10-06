@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appetizers | Recipe Hub 🍴</title>
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #fff8e1, #ffe0b2);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin: 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      background: #ffab91;
+      padding: 10px 20px;
+      border-radius: 20px;
+      margin: 5px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #ffcc80;
+      color: #333;
+      transform: scale(1.05);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .recipe {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    .recipe h2 {
+      color: #e65100;
+    }
+
+    ul, ol {
+      text-align: left;
+      max-width: 600px;
+      margin: 0 auto 10px;
+    }
+
+    footer {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+      border-top-left-radius: 50px;
+      border-top-right-radius: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🥗 Appetizers</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="appetizers.html">Appetizers</a>
+      <a href="desserts.html">Desserts</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <div class="recipe">
+      <h2>1. Bruschetta Delight</h2>
+      <h3>Ingredients:</h3>
+      <ul>
+        <li>Baguette slices</li>
+        <li>Chopped tomatoes</li>
+        <li>Fresh basil leaves</li>
+        <li>Olive oil</li>
+        <li>Salt & pepper</li>
+      </ul>
+      <h3>Steps:</h3>
+      <ol>
+        <li>Toast the baguette slices until golden brown.</li>
+        <li>Mix tomatoes, basil, olive oil, and seasoning.</li>
+        <li>Spoon the mixture onto warm bread slices and serve fresh!</li>
+      </ol>
+    </div>
+
+    <div class="recipe">
+      <h2>2. Cheesy Garlic Bread Bites</h2>
+      <h3>Ingredients:</h3>
+      <ul>
+        <li>Bread slices</li>
+        <li>Butter & minced garlic</li>
+        <li>Mozzarella cheese</li>
+        <li>Parsley</li>
+      </ul>
+      <h3>Steps:</h3>
+      <ol>
+        <li>Spread garlic butter on bread and sprinkle cheese.</li>
+        <li>Bake until golden and bubbly.</li>
+        <li>Garnish with parsley and enjoy warm.</li>
+      </ol>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 Recipe Hub | Made with ❤️ for food lovers 🍞
+  </footer>
+
+</body>
+</html>
